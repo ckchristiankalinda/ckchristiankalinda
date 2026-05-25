@@ -77,7 +77,7 @@ Built SQL-based processes to clean and transform raw datasets into analytics-rea
 ## 📫 Contact Me
 
 <p align="center">
-  <a href="www.linkedin.com/in/kalinda-christian-b792063ba
+  <a href="https://www.linkedin.com/in/kalinda-christian-b792063ba/
 ">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
