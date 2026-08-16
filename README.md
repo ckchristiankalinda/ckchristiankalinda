@@ -159,7 +159,7 @@ CRM / Sales Sources
 
 🎯 **Outcome:** Analysis-ready datasets designed for reliable and consistent CRM & sales reporting.
 
-**[🔗 View Repository →](#)**
+**[🔗 View Repository →](https://github.com/ckchristiankalinda/sql-data-warehouse-project)**
 
 ---
 
@@ -199,7 +199,7 @@ An end-to-end sales analytics project combining **Python EDA + Power BI Business
 
 🎯 **Key finding:** Identified underperforming categories and analyzed discount-driven profit erosion.
 
-**[🔗 View Repository →](#)**
+**[🔗 View Repository →](https://github.com/ckchristiankalinda/codealpha_tasks)**
 
 ---
 
@@ -240,7 +240,7 @@ Data Model
 
 🎯 **Outcome:** Stakeholder-ready BI solution aligned with defined business requirements.
 
-**[🔗 View Repository →](#)**
+**[🔗 View Repository →](https://github.com/ckchristiankalinda/codealpha_tasks/tree/main/Task_2/global-sales-analysis-dashboard)**
 
 ---
 
@@ -263,7 +263,7 @@ An interactive financial analytics dashboard designed around financial KPIs and 
 
 🎯 **Goal:** Consolidate financial metrics into a single analytical view for faster decision-making.
 
-**[🔗 View Repository →](#)**
+**[🔗 View Repository →](https://github.com/ckchristiankalinda/-Financial-Analytics-Dashboard-Power-BI)**
 
 ---
 
