@@ -1,6 +1,3 @@
-Oui. Pour un **GitHub Profile README**, je te recommande un design plus moderne de type **Data/Analytics portfolio** : moins de texte, meilleure hiérarchie visuelle, badges, sections compactes, architecture data, stack technique et projets mis en avant.
-
-Je te propose cette version, beaucoup plus professionnelle et orientée **Data Analyst → Analytics Engineer** :
 
 # 👋 Hi, I'm **MUTIA KALINDA CHRISTIAN**
 
