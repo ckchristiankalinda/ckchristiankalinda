@@ -74,7 +74,7 @@ My approach combines technical implementation with an understanding of business 
 
 ## Featured Projects
 
-### 01. Kivu Retail Distribution — End-to-End Analytics Engineering
+### 01. Kivu Retail Distribution - End-to-End Analytics Engineering
 
 **Python · PostgreSQL · dbt · SQL · Power BI · DAX**
 
@@ -93,7 +93,7 @@ The project demonstrates how raw operational data can be transformed into struct
 
 [View Project Repository](https://github.com/ckchristiankalinda/kivu-retail-distribution-analytics-engineering)
 
-### 02. SQL Server Data Warehouse — CRM & Sales Analytics
+### 02. SQL Server Data Warehouse - CRM & Sales Analytics
 
 **Microsoft SQL Server · T-SQL · Data Warehousing · ETL · Star Schema**
 
