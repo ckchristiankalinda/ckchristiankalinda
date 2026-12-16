@@ -91,7 +91,7 @@ The project demonstrates how raw operational data can be transformed into struct
 
 **Business value:** A consolidated view of retail performance to support sales monitoring, product analysis and stock management.
 
-[View Project Repository](ADD_YOUR_KIVU_RETAIL_REPOSITORY_URL)
+[View Project Repository]([[ADD_YOUR_KIVU_RETAIL_REPOSITORY_URL](https://github.com/ckchristiankalinda/kivu-retail-distribution-analytics-engineering/tree/main)])
 
 ### 02. SQL Server Data Warehouse — CRM & Sales Analytics
 
