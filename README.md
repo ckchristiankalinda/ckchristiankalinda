@@ -1,380 +1,161 @@
+# MUTIA KALINDA CHRISTIAN
 
-# 👋 Hi, I'm **MUTIA KALINDA CHRISTIAN**
+### Data Analytics Engineer | Analytics Engineering | Business Intelligence
 
-### `Data Analyst` · `BI Developer` · `Analytics Engineer`
+I design and build analytical data solutions that turn raw, fragmented data into structured, tested and business-ready datasets.
+
+My work focuses on the engineering layer behind analytics: **SQL transformations, data modeling, warehouse design, data quality and BI delivery**. I work with **Python, PostgreSQL, SQL Server, Snowflake, dbt and Power BI** to develop data workflows that support consistent reporting and informed business decisions.
+
+I am particularly interested in building reliable analytical systems, from data ingestion and transformation to the final reporting layer.
+
+📍 Kampala, Uganda | Open to Data Analytics & Analytics Engineering opportunities
 
 <p align="left">
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white"/>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Power_Query-742774?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
-📍 **Kampala, Uganda** · 📊 **Data & Analytics** · 🚀 **Building toward Analytics Engineering**
+---
+
+## About Me
+
+I am a junior data professional trained in **Data Science with Artificial Intelligence**, developing practical expertise in Analytics Engineering and Business Intelligence.
+
+I focus on building the data foundation that makes analytics dependable. This means working beyond dashboards: understanding source data, transforming it with SQL and Python, designing analytical models, validating data quality and preparing datasets for reporting.
+
+My approach combines technical implementation with an understanding of business requirements. I aim to build solutions that are not only functional, but also maintainable, documented and useful to decision-makers.
+
+## Technical Skills & Tools
+
+### Analytics Engineering & Data Transformation
+- **Transformation:** dbt Core, SQL, ELT workflows, Python.
+- **Data Modeling:** Star Schema, Fact & Dimension Tables, Dimensional Modeling, staging and intermediate models.
+- **Data Warehousing:** Data warehouse architecture, analytical marts, Bronze / Silver / Gold architecture.
+- **Data Quality:** Data validation, testing concepts, handling duplicates, missing values and inconsistent records.
+- **Documentation:** Model documentation, structured SQL projects and Git version control.
+
+### Data Platforms & Databases
+- **Cloud Data Warehouse:** Snowflake.
+- **Relational Databases:** PostgreSQL, Microsoft SQL Server, MySQL.
+- **NoSQL:** MongoDB.
+- **Querying:** SQL, T-SQL, joins, CTEs, aggregations and analytical queries.
+
+### Programming & Data Processing
+- Python, Pandas, NumPy.
+- Data cleaning, preparation and validation.
+- Exploratory Data Analysis (EDA).
+- Data integration and transformation.
+- Matplotlib and Seaborn.
+
+### Business Intelligence & Analytics
+- Power BI, DAX, Power Query.
+- KPI design and business metrics.
+- Data visualization and dashboard development.
+- Tableau and Excel.
+- Translating business requirements into analytical reporting.
+
+### Development & Workflow Tools
+- Git and GitHub.
+- VS Code and Jupyter Notebook.
+- dbt Core.
+- SQL development environments.
+
+### Areas of Continued Development
+- Apache Airflow and workflow orchestration.
+- CI/CD for data projects.
+- Automated data quality testing.
+- Cloud data architecture and pipeline automation.
+- Advanced Snowflake and dbt practices.
 
 ---
 
-## 🧠 About Me
+## Featured Projects
 
-I transform **raw data into reliable, decision-ready insights** by combining analytics, business intelligence and data engineering principles.
+### 01. Kivu Retail Distribution — End-to-End Analytics Engineering
 
-My work covers the full analytics lifecycle:
+**Python · PostgreSQL · dbt · SQL · Power BI · DAX**
 
-```text
-Raw Data
-   │
-   ▼
-┌───────────────┐
-│ Extract       │
-│ Clean         │
-│ Validate      │
-└───────┬───────┘
-        ▼
-┌────────────────────┐
-│ Transform           │
-│ Model               │
-│ Data Quality        │
-└─────────┬──────────┘
-          ▼
-┌────────────────────┐
-│ Data Warehouse      │
-│ Star Schema         │
-│ Bronze / Silver /   │
-│ Gold Architecture   │
-└─────────┬──────────┘
-          ▼
-┌────────────────────┐
-│ SQL Analytics      │
-│ DAX                │
-│ KPI Development    │
-└─────────┬──────────┘
-          ▼
-┌────────────────────┐
-│ Power BI           │
-│ Dashboards         │
-│ Data Storytelling  │
-└─────────┬──────────┘
-          ▼
-    📈 BUSINESS INSIGHTS
-```
+An end-to-end retail analytics solution built around a fictional distribution business operating across Goma, Bukavu and Kinshasa in the Democratic Republic of Congo.
 
-> **My focus:** Build analytics solutions that are technically reliable, business-oriented and scalable.
+The project demonstrates how raw operational data can be transformed into structured analytical models and business-ready reporting.
+
+**Engineering and analytics work:**
+- Prepared and loaded source datasets into PostgreSQL.
+- Organized transformations into staging, intermediate and marts layers with dbt.
+- Developed fact and dimension models for sales and inventory analysis.
+- Applied data validation and business rules.
+- Built Power BI reports covering revenue, profitability, store performance, products and inventory.
+
+**Business value:** A consolidated view of retail performance to support sales monitoring, product analysis and stock management.
+
+[View Project Repository](ADD_YOUR_KIVU_RETAIL_REPOSITORY_URL)
+
+### 02. SQL Server Data Warehouse — CRM & Sales Analytics
+
+**Microsoft SQL Server · T-SQL · Data Warehousing · ETL · Star Schema**
+
+A data warehouse project focused on organizing CRM and sales data into a structured analytical environment.
+
+**Engineering work:**
+- Implemented a Bronze, Silver and Gold data architecture.
+- Developed SQL-based data loading and transformation workflows.
+- Cleaned and standardized source data.
+- Designed fact and dimension tables using dimensional modeling principles.
+- Added data quality checks to improve the reliability of analytical datasets.
+
+**Focus:** Building a structured foundation for consistent reporting and business analysis.
+
+[View Project Repository](https://github.com/ckchristiankalinda/sql-data-warehouse-project)
+
+### 03. Global Superstore — Business & Sales Analytics
+
+**Python · Pandas · NumPy · Power BI · DAX**
+
+An analytical project using more than 51,290 sales transactions to investigate business performance, profitability and commercial trends.
+
+**Analytical work:**
+- Prepared and explored transactional data using Python.
+- Evaluated revenue, profit and discount impact.
+- Analyzed product categories and regional performance.
+- Developed business KPIs and DAX measures.
+- Designed an interactive Power BI report with three dashboard pages.
+
+**Focus:** Turning transactional data into actionable insights on sales performance and profitability.
+
+[View Project Repository](https://github.com/ckchristiankalinda/codealpha_tasks)
 
 ---
 
-# 🛠️ Tech Stack
+## Professional Interests
 
-### 📊 Analytics & BI
+I am interested in the engineering practices that make data platforms reliable and scalable:
+
+- Building and maintaining SQL-based transformation workflows.
+- Designing clean, reusable and documented analytical models.
+- Improving data quality and consistency.
+- Working with cloud data warehouses such as Snowflake.
+- Connecting data engineering workflows to business intelligence solutions.
+- Developing automated and maintainable analytics pipelines.
+
+## Let's Connect
+
+I am open to opportunities where I can contribute to data analytics, analytics engineering, data warehousing and business intelligence projects.
 
 <p align="left">
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/DAX-FFB900?style=flat-square&logoColor=black"/>
-<img src="https://img.shields.io/badge/Power_Query-742774?style=flat-square"/>
-<img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white"/>
-<img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-</p>
-
-### 🗄️ SQL & Databases
-
-<p align="left">
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-</p>
-
-### 🐍 Python & Data
-
-<p align="left">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square"/>
-</p>
-
-### 🏗️ Data Engineering & Analytics Engineering
-
-```text
-ETL / ELT
-Data Warehousing
-Dimensional Modeling
-Star Schema
-Medallion Architecture
-Data Pipelines
-Data Integration
-Data Quality
-Fact & Dimension Modeling
-```
-
-### 🔧 Tools
-
-`Git` · `GitHub` · `Jupyter Notebook` · `VS Code` · `Microsoft Excel`
-
----
-
-# 🚀 Featured Data Projects
-
-## 🏗️ 01 — SQL Server Data Warehouse
-
-### CRM & Sales Analytics
-
-**Stack:** `SQL Server` `T-SQL` `Star Schema` `Medallion Architecture`
-
-A complete analytical data warehouse built using a **Bronze → Silver → Gold architecture**.
-
-**What I built**
-
-* 🥉 **Bronze Layer** — Raw data ingestion
-* 🥈 **Silver Layer** — Cleaning & transformation
-* 🥇 **Gold Layer** — Business-ready analytical models
-* ⭐ Fact & Dimension tables
-* 🔍 Data quality checks
-* 📐 Star Schema
-* 📊 Analytical SQL queries
-
-**Architecture**
-
-```text
-CRM / Sales Sources
-        │
-        ▼
-   🥉 BRONZE
-   Raw Layer
-        │
-        ▼
-   🥈 SILVER
- Cleaned Layer
-        │
-        ▼
-    🥇 GOLD
- Business Layer
-        │
-        ▼
-  SQL Analytics
-```
-
-🎯 **Outcome:** Analysis-ready datasets designed for reliable and consistent CRM & sales reporting.
-
-**[🔗 View Repository →](https://github.com/ckchristiankalinda/sql-data-warehouse-project)**
-
----
-
-# 📈 02 — Global Superstore Sales Analysis
-
-### 51,290+ Transactions
-
-**Stack:** `Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Power BI` `DAX`
-
-An end-to-end sales analytics project combining **Python EDA + Power BI Business Intelligence**.
-
-### 🔎 Analysis
-
-* Sales performance
-* Profitability
-* Discount impact
-* Category performance
-* Regional analysis
-* Product trends
-* KPI development
-
-### 📊 Power BI
-
-**13 DAX Measures** · **3 Dashboard Pages**
-
-```text
-                    SALES ANALYTICS
-                           │
-        ┌──────────────────┼──────────────────┐
-        ▼                  ▼                  ▼
-     Revenue            Profit            Discount
-        │                  │                  │
-        └──────────────────┼──────────────────┘
-                           ▼
-                    Business Insights
-```
-
-🎯 **Key finding:** Identified underperforming categories and analyzed discount-driven profit erosion.
-
-**[🔗 View Repository →](https://github.com/ckchristiankalinda/codealpha_tasks)**
-
----
-
-# 🛒 03 — Retail Sales BI Solution
-
-### From Raw Data → Business Dashboard
-
-**Stack:** `Python` `Power BI` `DAX` `Power Query`
-
-Built a complete reporting solution starting from data preparation and ending with an interactive Power BI dashboard.
-
-### Pipeline
-
-```text
-Raw Retail Data
-      ↓
-Python Cleaning
-      ↓
-Data Validation
-      ↓
-Power Query
-      ↓
-Data Model
-      ↓
-20 DAX Measures
-      ↓
-4-Page Power BI Dashboard
-```
-
-### Business Focus
-
-* KPI monitoring
-* Sales performance
-* Product analysis
-* Interactive filtering
-* Stakeholder reporting
-* BRD → Dashboard translation
-
-🎯 **Outcome:** Stakeholder-ready BI solution aligned with defined business requirements.
-
-**[🔗 View Repository →](https://github.com/ckchristiankalinda/codealpha_tasks/tree/main/Task_2/global-sales-analysis-dashboard)**
-
----
-
-# 💰 04 — FinSight
-
-### Financial Performance Dashboard
-
-**Stack:** `Power BI` `DAX` `Power Query`
-
-An interactive financial analytics dashboard designed around financial KPIs and performance monitoring.
-
-**Key components**
-
-* Financial KPI tracking
-* DAX measures
-* Power Query transformations
-* Data modeling
-* Interactive reporting
-* Performance analysis
-
-🎯 **Goal:** Consolidate financial metrics into a single analytical view for faster decision-making.
-
-**[🔗 View Repository →](https://github.com/ckchristiankalinda/-Financial-Analytics-Dashboard-Power-BI)**
-
----
-
-# 🧩 My Analytics Engineering Mindset
-
-I approach data projects with three principles:
-
-### 01 — 🧹 Reliable Data
-
-> Clean, validated and trustworthy data comes first.
-
-### 02 — 🏗️ Strong Data Models
-
-> Good analytics starts with a well-designed data model.
-
-### 03 — 📊 Business Impact
-
-> Technical work should ultimately answer a business question.
-
----
-
-# 📚 Currently Developing
-
-I'm currently deepening my knowledge in:
-
-```text
-Advanced SQL
-     │
-     ├── Query Optimization
-     ├── Complex Transformations
-     └── Analytical SQL
-
-Analytics Engineering
-     │
-     ├── Dimensional Modeling
-     ├── Data Warehousing
-     ├── ETL / ELT
-     └── Data Quality
-
-Business Intelligence
-     │
-     ├── Advanced DAX
-     ├── Power BI
-     └── Data Storytelling
-
-Data Engineering
-     │
-     ├── Data Pipelines
-     ├── Data Integration
-     └── Scalable Data Architecture
-```
-
----
-
-# 📂 What You'll Find Here
-
-| Area                     | Focus                                 |
-| ------------------------ | ------------------------------------- |
-| 📊 Data Analytics        | EDA, KPIs, trends & business insights |
-| 🗄️ SQL                  | Advanced queries & analytical SQL     |
-| 🏗️ Data Warehousing     | Star Schema & dimensional modeling    |
-| 🔄 ETL / ELT             | Data extraction & transformation      |
-| 📈 Power BI              | Dashboards, DAX & reporting           |
-| 🐍 Python                | Data analysis & automation            |
-| 🧱 Analytics Engineering | Reliable analytical data models       |
-
----
-
-# 🎯 Career Direction
-
-I'm building toward roles where **Data Analytics meets Data Engineering**.
-
-```text
-                 DATA
-                  │
-        ┌─────────┼─────────┐
-        ▼         ▼         ▼
-     ANALYTICS     BI      ENGINEERING
-        │         │         │
-        └─────────┼─────────┘
-                  ▼
-        ANALYTICS ENGINEERING
-                  │
-                  ▼
-        RELIABLE DATA PRODUCTS
-```
-
-### Open to opportunities in:
-
-`Data Analyst` · `BI Developer` · `Analytics Engineer` · `Junior Data Engineer` · `Data & Analytics Internships`
-
----
-
-# 🤝 Let's Connect
-
-<p align="left">
-<a href="mailto:ckchristiankalinda5@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mutia-kalinda-christian-b792063ba/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+  <a href="mailto:ckchristiankalinda5@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/mutia-kalinda-christian-b792063ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/ckchristiankalinda">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-### 💡 *Turning raw data into reliable insights.*
-
-### 🚀 *Building data solutions that support better decisions.*
-
----
-
-⭐ **If you find my projects useful, feel free to explore the repositories and connect with me.**
+**Building reliable data models. Engineering better analytics. Delivering business-ready data.**
